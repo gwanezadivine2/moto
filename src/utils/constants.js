@@ -1,0 +1,1 @@
+export const ROLES = ["rider", "company", "cooperative"];
